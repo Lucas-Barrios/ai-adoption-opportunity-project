@@ -1,6 +1,6 @@
 # AI Adoption Opportunity Project [![Deploy Status](https://img.shields.io/badge/dashboard-live%20on%20Render-brightgreen)](https://ai-adoption-opportunity-project.onrender.com)
-## Market Research and Business Case — Education Consulting / LATAM → Germany
-**Student:** Lucas Barrios | **Programme:** Ironhack Berlin — AI & Integration Consulting | **Date:** June 2026
+## Market research and business case: education consulting, LATAM to Germany
+**Student:** Lucas Barrios | **Programme:** Ironhack Berlin, AI & Integration Consulting | **Date:** June 2026
 
 ## Live Dashboard
 
@@ -12,7 +12,7 @@
 
 ## What This Project Is
 
-This project builds a complete AI adoption business case for a fictional client — Cleo, CEO of a small digital-first education consulting firm that helps Spanish-speaking Latin Americans navigate university, Ausbildung (vocational training), and work visa pathways into Germany.
+This project builds a complete AI adoption business case for a fictional client: Cleo, CEO of a small digital-first education consulting firm that helps Spanish-speaking Latin Americans navigate university, Ausbildung (vocational training), and work visa pathways into Germany.
 
 The central question is not "should Cleo use AI?" The better question is: **where does market data show AI adoption is worth investing in for this sector and company size?**
 
@@ -22,8 +22,8 @@ The deliverable is a research-backed, evidence-driven recommendation supported b
 
 ## Sector and Company Size
 
-**Sector:** Education consulting — study abroad and immigration advisory
-**Company size:** Small, digital-first, 1–10 employees, fully remote
+**Sector:** Education consulting (study abroad and immigration advisory)
+**Company size:** Small, digital-first, 1 to 10 employees, fully remote
 **Target market:** Spanish-speaking Latin Americans (Colombia, Brazil, Mexico, Chile, Peru) pursuing German university, Ausbildung, or skilled work pathways
 
 ---
@@ -52,7 +52,6 @@ ai-adoption-opportunity-project/
 │
 ├── dashboard/
 │   ├── dashboard_dash.py             # Main Plotly Dash dashboard (PRIMARY)
-│   ├── dashboard.py                  # Streamlit version (supplementary)
 │   └── dashboard_documentation.md   # Dashboard design and data documentation
 │
 ├── implementation/
@@ -151,13 +150,13 @@ The Plotly Dash dashboard is the primary deliverable. It presents the business c
 
 ### Interactive Features
 
-- **Pathway Focus filter** — University / Ausbildung / Work Visa — updates Germany Supply and AI Use Cases sections
-- **Priority Market filter** — Colombia / Brazil / Mexico / Chile — updates LATAM Demand and Student Profiles
-- **LATAM Countries multi-select** — filters outbound mobility charts
-- **Year Range slider** — filters outbound mobility trend lines
-- **Investment Scenario toggle** — Solo Operator / Small Team / Full Team — updates ROI cost structure
-- **Interactive ROI calculator** — conversion rate and average ticket sliders update the break-even projection in real time
-- **Progress step indicator** — always shows which section of the 7-section argument is active
+- **Pathway Focus filter** (University, Ausbildung, Work Visa) updates the Germany Supply and AI Use Cases sections
+- **Priority Market filter** (Colombia, Brazil, Mexico, Chile) updates LATAM Demand and Student Profiles
+- **LATAM Countries multi-select** filters the outbound mobility charts
+- **Year Range slider** filters the outbound mobility trend lines
+- **Investment Scenario toggle** (Solo Operator, Small Team, Full Team) updates the ROI cost structure
+- **Interactive ROI calculator**: the conversion rate and average ticket sliders update the break-even projection in real time
+- **Progress step indicator** shows which of the seven sections you are in
 
 ---
 
@@ -184,7 +183,7 @@ The Plotly Dash dashboard is the primary deliverable. It presents the business c
 
 1. **Demand is structural, not cyclical.** Canada's 50%+ permit drop and Australia's tightening are redirecting LATAM students toward Europe permanently. Germany enrolled a record 420,000+ international students in 2025/26 and is actively expanding capacity.
 
-2. **The supply gap is urgent.** Germany has 617,000 unfilled jobs, Ausbildung positions average 222 days unfilled in nursing, and the 2023 Fachkräfteeinwanderungsgesetz opened non-EU vocational training visas. The regulatory door is open — the Spanish-language advisory infrastructure is not.
+2. **The supply gap is urgent.** Germany has 617,000 unfilled jobs, Ausbildung positions average 222 days unfilled in nursing, and the 2023 Fachkräfteeinwanderungsgesetz opened non-EU vocational training visas. The regulatory door is open. The Spanish-language advisory infrastructure is not.
 
 3. **No competitor occupies this position.** Every major study abroad AI platform (Leverage Edu, ApplyBoard, Study Metro) is generic and English-first. Zero AI-native Spanish-language advisory services exist for the Germany pathway. The competitive white space is real and currently unclaimed.
 
@@ -194,7 +193,7 @@ The Plotly Dash dashboard is the primary deliverable. It presents the business c
 
 ## Compliance Notes
 
-Two AI use cases (UC-01 and UC-02) are classified as **High Risk** under EU AI Act Annex III — they profile individuals for educational access and vocational training assignment. Articles 9–15 compliance obligations apply including human oversight gate, DPIA, audit logging, and EU database registration before August 2, 2026.
+Two AI use cases (UC-01 and UC-02) are classified as **High Risk** under EU AI Act Annex III, because they profile individuals for educational access and vocational training. Articles 9 to 15 apply, including a human oversight gate, a DPIA, audit logging and EU database registration. At the time of writing (June 2026) these obligations were scheduled to apply from 2 August 2026.
 
 All student data handling is subject to GDPR. Data Processing Agreements required with all third-party processors (LLM APIs, WhatsApp, CRM) before platform launch.
 
@@ -237,7 +236,7 @@ The dashboard is deployed on Render.com as a Python web service.
 - Python: 3.14.3
 - All 8 datasets committed to the repository and served directly
 
-**Note on free tier:** Render's free tier spins down after 15 minutes of inactivity. The first load after inactivity may take 30–60 seconds. Subsequent loads are fast.
+**Note on free tier:** Render's free tier spins down after 15 minutes of inactivity. The first load after inactivity can take 30 to 60 seconds. Subsequent loads are fast.
 
 **To redeploy after changes:**
 1. Push to main branch on GitHub
@@ -254,19 +253,18 @@ The dashboard is deployed on Render.com as a Python web service.
 | `research/use_case_discovery.md` | 10 AI use cases scored across Business Impact, Differentiation, AI Fit, Feasibility, and Time to Value. Competitive landscape table. Primary and secondary recommendations with justification. |
 | `implementation/solution_proposal.md` | Full investment case including build vs buy decisions, end-to-end system flow, two cost scenarios (MVP and scale), ROI analysis, and the strategic window argument. |
 | `implementation/implementation_plan.md` | Day-by-day 14-day MVP sprint, complete tech stack with configuration sequence, dependency tree, go-live checklist with 20 items, rollback procedures for 5 failure scenarios. |
-| `cost_estimation/cost_analysis.md` | Cost per use case, Scenario A (€3,700 MVP) and Scenario B (€16K–€19K/month scale), revenue model with three tiers, break-even analysis, opportunity cost argument. |
+| `cost_estimation/cost_analysis.md` | Cost per use case, Scenario A (€3,700 MVP) and Scenario B (€16K to €19K a month at scale), revenue model with three tiers, break-even analysis, opportunity cost argument. |
 | `cost_estimation/timeline_estimate.md` | 14-day critical path with day-by-day tasks, 12-month milestone roadmap, compliance timeline tied to EU AI Act August 2026 enforcement, dependency and blocker register. |
-| `dashboard/dashboard_dash.py` | Plotly Dash dashboard — primary deliverable. 8 datasets, 7 sections, 5 interactive filters, real-time ROI calculator, responsive design. |
-| `dashboard/dashboard.py` | Streamlit version — supplementary. Same data and narrative, alternative rendering. |
+| `dashboard/dashboard_dash.py` | Plotly Dash dashboard, the primary deliverable. 8 datasets, 7 sections, 5 interactive filters, real-time ROI calculator, responsive design. |
 | `dashboard/dashboard_documentation.md` | Full documentation of dashboard design decisions, chart type rationale, data sources, section-by-section breakdown, and technical architecture. |
 
 ---
 
 ## Methodology Notes
 
-**Use case scoring framework:** Each of the 10 AI use cases was scored across 5 dimensions (Business Impact, Differentiation, AI Fit, Feasibility, Time to Value) on a 1–5 scale. Maximum score: 25. Priority tiers: Critical (20+), High (15–19), Medium (10–14). Scores reflect market evidence from the research phase, not subjective preference.
+**Use case scoring framework:** Each of the 10 AI use cases was scored across 5 dimensions (Business Impact, Differentiation, AI Fit, Feasibility, Time to Value) on a 1 to 5 scale. Maximum score: 25. Priority tiers: Critical (20+), High (15 to 19), Medium (10 to 14). Scores reflect market evidence from the research phase, not subjective preference.
 
-**Risk scoring:** Risks scored as Likelihood (1–5) × Impact (1–5). Maximum risk score: 25. High-risk threshold: 15+. Risk register contains 9 identified risks across Regulatory, Legal, Operational, Market, Ethical, Technical, and Reputational categories.
+**Risk scoring:** Risks scored as Likelihood (1 to 5) × Impact (1 to 5). Maximum risk score: 25. High-risk threshold: 15+. Risk register contains 9 identified risks across Regulatory, Legal, Operational, Market, Ethical, Technical, and Reputational categories.
 
 **EU AI Act classification:** Based on Regulation (EU) 2024/1689 and its Annexes. Classification methodology: check for Annex III triggers (education and vocational training systems that profile individuals for access), then assess whether automated processing affects significant decisions about natural persons.
 
@@ -276,3 +274,7 @@ The dashboard is deployed on Render.com as a Python web service.
 
 *AI Adoption Opportunity Project · Ironhack Berlin AI & Integration Consulting Program · June 2026*
 *Lucas Barrios · Kairos Consulting · kairosconsulting.co*
+
+## Licence
+
+The code in this repository is released under the [MIT License](LICENSE). The datasets in `data/` come from the public sources listed under [Datasets](#datasets) and keep their original licences.
